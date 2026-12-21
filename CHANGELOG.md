@@ -1,5 +1,9 @@
 # Changelog
 
+## v1.1.0 (2026-12-21)
+
+- Toolkit: added Microsoft AI Fundamentals certification, and n8n, Zapier and Netlify to build and ship.
+
 ## v1.0.0 (2026-12)
 
 - First version of the personal site: hero, impact numbers, how I build AI, selected builds, toolkit, career path, current work and contact.
