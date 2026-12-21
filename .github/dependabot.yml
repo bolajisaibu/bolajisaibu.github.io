@@ -1,0 +1,12 @@
+# Opens a pull request when any GitHub Action used here releases a new version.
+# Each update still goes through the normal PR checks and your review.
+version: 2
+updates:
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: weekly
+    commit-message:
+      prefix: chore
+    labels:
+      - dependencies
