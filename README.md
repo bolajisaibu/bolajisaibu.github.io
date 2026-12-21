@@ -13,8 +13,6 @@ A one-page portfolio for AI engineering roles: positioning, agent architecture, 
 - Plain HTML, CSS and SVG. No framework, no build step.
 - Styles live in `assets/site.css` and scripts in `assets/site.js`. No inline code, so a strict Content Security Policy can block anything injected.
 - A small script fades sections in on scroll. The page works fully without it.
-- Brand: Bolaji Saibu personal brand v1 (Obsidian, Bone, Marigold, Steel, Mist).
-- Fonts: Fraunces and IBM Plex Sans, self-hosted in `assets/fonts` under the SIL Open Font License (licence files included).
 
 ## How to run it locally
 

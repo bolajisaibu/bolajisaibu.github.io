@@ -1,9 +1,5 @@
 # Changelog
 
-## v1.2.0 (2026-12-21)
-
-- Rebrand to the Bolaji Saibu personal brand: Obsidian, Bone, Marigold, Steel and Mist; Fraunces headings and IBM Plex Sans body; one Marigold accent per graphic; B mark favicon.
-
 ## v1.1.0 (2026-12-21)
 
 - Toolkit: added Microsoft AI Fundamentals certification, and n8n, Zapier and Netlify to build and ship.
