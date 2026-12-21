@@ -1,0 +1,45 @@
+# Continuous deployment to GitHub Pages.
+# Every merge to main re-runs all checks, then publishes the site.
+# If any check fails, nothing is published and the live site stays as it was.
+name: Deploy site
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:   # manual "redeploy" button in the Actions tab
+
+permissions:
+  contents: read
+
+# Only one deployment at a time; a newer merge waits for the current one.
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  checks:
+    uses: ./.github/workflows/checks.yml
+
+  deploy:
+    name: Publish to GitHub Pages
+    needs: checks
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write      # publish the site
+      id-token: write   # prove to Pages that this run is genuine
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/configure-pages@v6
+      - name: Package only the public website files
+        run: |
+          mkdir _site
+          cp index.html 404.html .nojekyll _site/
+          cp -r assets _site/
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: _site
+      - id: deployment
+        uses: actions/deploy-pages@v5

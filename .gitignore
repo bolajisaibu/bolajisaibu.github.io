@@ -1,0 +1,14 @@
+# Secrets and local files never go in this repo
+.env
+*.env
+*.key
+*.pem
+# Data files (no real records in repos)
+*.csv
+*.xlsx
+*.sql
+*.db
+# OS and editor clutter
+.DS_Store
+Thumbs.db
+.vscode/
