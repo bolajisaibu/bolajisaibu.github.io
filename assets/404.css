@@ -1,4 +1,5 @@
-body{margin:0;min-height:100vh;display:grid;place-items:center;background:#070B1A;color:#E7E9FF;font-family:"Segoe UI",-apple-system,Helvetica,Arial,sans-serif;text-align:center;padding:24px}
-code{font-family:ui-monospace,Consolas,monospace;color:#2DE2C5}
-a{color:#07101A;background:linear-gradient(90deg,#2DE2C5,#8B7CF6);padding:12px 20px;border-radius:10px;text-decoration:none;font-weight:600;display:inline-block;margin-top:20px}
-.sub{color:#AEB6DA}
+body{margin:0;min-height:100vh;display:grid;place-items:center;background:#15171C;color:#F4F1EA;font-family:"IBM Plex Sans",Arial,sans-serif;text-align:center;padding:24px}
+code{font-family:ui-monospace,Consolas,monospace;color:#DDE4EA}
+a{color:#15171C;background:#F2A900;padding:12px 20px;border-radius:10px;text-decoration:none;font-weight:600;display:inline-block;margin-top:20px}
+.sub{color:#DDE4EA}
+h1{font-family:Georgia,serif}
